@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-fusebloom-1b6abf28",
+  "title": "Fusebloom",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-fusebloom-1b6abf28-a.gbc",
+      "sha256": "1b6abf28b1febf3092711fcfb0f043401164d969813f6b34fcfc531cc060292e",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Arcade"
+  ],
+  "description": "Every star widens your blast and speeds your fall. Risk the GO! window for more lamps, or kick back up for another pass.",
+  "controls": [
+    "Start to play or retry the current sky. Select at results returns to the title.",
+    "Left and Right steer. Hold Up to slow the fall or Down to dive.",
+    "Tap A to kick upward twice per sky. Spare kicks earn bonus points.",
+    "Tap B once to burst. Mint lamps count toward the quota. Wait for GO!"
+  ],
+  "instructions": "Light 4, 6, then 7 lanterns in one burst per sky. Hit either lamp on a wire to light both.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/fusebloom",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
